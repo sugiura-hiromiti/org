@@ -109,19 +109,25 @@ aiueo
 | [[bbb][bbb]]     |      |   |
 #+END:
 #+BEGIN: org-ql :query (todo)
-| Heading                                                                        | Todo | P |
-|--------------------------------------------------------------------------------+------+---|
-| [[uに--no-input-updateオプションを追加する][uに--no-input-updateオプションを追加する]]                                      | TODO |   |
-| [[reaperのテーマ設定][reaperのテーマ設定]]                                                            | TODO |   |
-| [[feature同士の依存関係を記述できるようにしたい][feature同士の依存関係を記述できるようにしたい]]                                | TODO |   |
-| [[windows app no zikkoukankyou dounyuu][windows app no zikkoukankyou dounyuu]]                                           | TODO |   |
-| [[cmd + ctrl + h/lによるfloating windowの横移動ができない][cmd + ctrl + h/lによるfloating windowの横移動ができない]]                       | TODO |   |
-| [[nushellの補完やintegrationでobsoleteな部分がないかを検査][nushellの補完やintegrationでobsoleteな部分がないかを検査]]                     | TODO |   |
-| [[jjのnu scripts補完とcarapaceを比較][jjのnu scripts補完とcarapaceを比較]]                                            | TODO |   |
-| [[kitty no settei wo nix ni ikou suru][kitty no settei wo nix ni ikou suru]]                                            | TODO |   |
-| [[hotkey terminal wo settei suru. kitty no quick terminal wo riyou suru][hotkey terminal wo settei suru. kitty no quick terminal wo riyou suru]]          | TODO |   |
-| [[nixvirt nituite siraberu][nixvirt nituite siraberu]]                                                       | TODO |   |
-| [[dotfilesが提供するインストーラーを複数のストレージがあるマシンに対応させる][dotfilesが提供するインストーラーを複数のストレージがあるマシンに対応させる]] | TODO |   |
+| Heading                                                                                     | Todo | P |
+|---------------------------------------------------------------------------------------------+------+---|
+| [[nushellの補完やintegrationでobsoleteな部分がないかを検査][nushellの補完やintegrationでobsoleteな部分がないかを検査]]                                  | TODO |   |
+| [[jjのnu scripts補完とcarapaceを比較][jjのnu scripts補完とcarapaceを比較]]                                                         | TODO |   |
+| [[hotkey terminal wo settei suru. kitty no quick terminal wo riyou suru][hotkey terminal wo settei suru. kitty no quick terminal wo riyou suru]]                       | TODO |   |
+| [[nixvirt nituite siraberu][nixvirt nituite siraberu]]                                                                    | TODO |   |
+| [[dotfilesが提供するインストーラーを複数のストレージがあるマシンに対応させる][dotfilesが提供するインストーラーを複数のストレージがあるマシンに対応させる]]              | TODO |   |
+| [[elisp bufferでcheckdocの自動修正をlsp actionと同じkeybindで呼び出せるようにwrapperを書く][elisp bufferでcheckdocの自動修正をlsp actionと同じkeybindで呼び出せるようにwrapperを書く]] | TODO |   |
+| [[lean4を試してみる][lean4を試してみる]]                                                                          | TODO |   |
+| [[nushellでのemacsclient wrapperのeの挙動を確かめ修正する][nushellでのemacsclient wrapperのeの挙動を確かめ修正する]]                                   | TODO |   |
+| [[consult-dirを一般化したものを自作する][consult-dirを一般化したものを自作する]]                                                     | TODO |   |
+| [[verticoの設定詰める][verticoの設定詰める]]                                                                        | TODO |   |
+| [[embark-consultを深掘りする][embark-consultを深掘りする]]                                                                 | TODO |   |
+| [[nushellの設定を詰める][nushellの設定を詰める]]                                                                      | TODO |   |
+| [[nix/modules/home/base/cli.nixの存在を見直す][nix/modules/home/base/cli.nixの存在を見直す]]                                                | TODO |   |
+| [[desktopでemacsからの通知を受け取れるようにする][desktopでemacsからの通知を受け取れるようにする]]                                            | TODO |   |
+| [[providerをpathで登録する][providerをpathで登録する]]                                                                   | TODO |   |
+| [[emacsの正規表現を学ぶ][emacsの正規表現を学ぶ]]                                                                      | TODO |   |
+| [[visual-replace no zikkou hanni sentaku nituite siraberu][visual-replace no zikkou hanni sentaku nituite siraberu]]                                     | TODO |   |
 #+END:
 * DONE abcdef
 
@@ -156,23 +162,23 @@ https://www.nct9.ne.jp/m_hiroi/func/haskell.html
 :PROPERTIES:
 :CREATED: [2026-10-22 Thu 01:50]
 :END:
-* TODO uに--no-input-updateオプションを追加する
+* DONE uに--no-input-updateオプションを追加する
 :PROPERTIES:
 :CREATED: [2026-10-22 Thu 01:51]
 :END:
-* TODO reaperのテーマ設定
+* DONE reaperのテーマ設定
 :PROPERTIES:
 :CREATED: [2026-10-30 Fri 16:11]
 :END:
-* TODO feature同士の依存関係を記述できるようにしたい
+* DONE feature同士の依存関係を記述できるようにしたい
 :PROPERTIES:
 :CREATED: [2026-11-12 Thu 19:38]
 :END:
-* TODO windows app no zikkoukankyou dounyuu
+* DONE windows app no zikkoukankyou dounyuu
 :PROPERTIES:
 :CREATED: [2026-11-12 Thu 20:59]
 :END:
-* TODO cmd + ctrl + h/lによるfloating windowの横移動ができない :niri:
+* DONE cmd + ctrl + h/lによるfloating windowの横移動ができない         :niri:
 :PROPERTIES:
 :CREATED: [2026-11-15 Sun 19:47]
 :END:
@@ -308,7 +314,7 @@ https://www.nct9.ne.jp/m_hiroi/func/haskell.html
 - DLCの導入なしでも基本装備は入手できる。
 - Phantom Liberty導入後にはCOX-2なども比較候補になる。
 
-* TODO kitty no settei wo nix ni ikou suru
+* DONE kitty no settei wo nix ni ikou suru
 :PROPERTIES:
 :CREATED: [2026-11-25 Wed 14:17]
 :END:
@@ -332,3 +338,116 @@ https://www.nct9.ne.jp/m_hiroi/func/haskell.html
 :PROPERTIES:
 :CREATED: [2026-11-25 Wed 14:59]
 :END:
+
+* TODO elisp bufferでcheckdocの自動修正をlsp actionと同じkeybindで呼び出せるようにwrapperを書く
+:PROPERTIES:
+:CREATED: [2026-11-26 Thu 09:46]
+:END:
+emacs32 refactor
+
+* TODO lean4を試してみる
+:PROPERTIES:
+:CREATED: [2026-11-26 Thu 12:29]
+:END:
+
+* TODO nushellでのemacsclient wrapperのeの挙動を確かめ修正する
+:PROPERTIES:
+:CREATED: [2026-11-26 Thu 15:05]
+:END:
+
+* DONE migemo + コンテキストによってimeを自動スイッチする機能(どこかにそんなプラグインがあった気がする)を組み合わせればimeを意識しない環境になるのでは？
+:PROPERTIES:
+:CREATED: [2026-11-26 Thu 16:00]
+:END:
+
+* DONE https://share.google/aimode/gySoZMDrNk5c4kXoP
+:PROPERTIES:
+:CREATED: [2026-11-27 Fri 18:13]
+:END:
+
+* DONE 正規表現学ぶ
+:PROPERTIES:
+:CREATED: [2026-11-27 Fri 18:44]
+:END:
+
+* TODO consult-dirを一般化したものを自作する
+:PROPERTIES:
+:CREATED: [2026-11-28 Sat 17:41]
+:END:
+5. consult-dirを一般化したものが欲しいんだけど実在する？
+
+「ミニバッファの入力途中に、別のコンテキストから候補を引っ張ってきて現在のプロンプトに挿入・置換する」という仕組みを完全に一般化した単一パッケージは存在しません。
+ただし、発想を少し変えることで同様の体験は実現できます。
+• Embarkを使う（逆転の発想）:
+何かを選んでからアクションを起こすのではなく、consult-fd や consult-ripgrep、あるいは自作のリストから候補を選び、embark-act 経由で「その文字列を現在のミニバッファに挿入する（embark-insert）」という使い方ができます。
+• 自作コマンド化（実は簡単）:
+consult-dir の中身は「候補リストを集めて completing-read で選び、ミニバッファのテキストを書き換える」だけのシンプルなElispです。定型文、スニペット、環境変数など、挿入したい対象が決まっているなら、minibuffer-local-map にバインドする数十行の関数で再現できます。
+
+* TODO verticoの設定詰める
+:PROPERTIES:
+:CREATED: [2026-11-29 Sun 11:13]
+:END:
+
+* TODO embark-consultを深掘りする
+:PROPERTIES:
+:CREATED: [2026-11-29 Sun 11:23]
+:END:
+
+* DONE glideのキーバインド大掃除
+:PROPERTIES:
+:CREATED: [2026-11-29 Sun 11:27]
+:END:
+
+* TODO nushellの設定を詰める
+:PROPERTIES:
+:CREATED: [2026-11-29 Sun 12:14]
+:END:
+
+* TODO nix/modules/home/base/cli.nixの存在を見直す
+:PROPERTIES:
+:CREATED: [2026-11-29 Sun 13:09]
+:END:
+
+* TODO desktopでemacsからの通知を受け取れるようにする
+:PROPERTIES:
+:CREATED: [2026-11-29 Sun 13:35]
+:END:
+
+* TODO providerをpathで登録する
+:PROPERTIES:
+:CREATED: [2026-11-29 Sun 17:57]
+:END:
+
+* DONE featureがnixosとhomeで分断されているので解消したい
+:PROPERTIES:
+:CREATED: [2026-11-29 Sun 19:38]
+:END:
+standalone(NixOS 以外の Linux、Darwin)には NixOS の評価がないので、HM 側だけで成立する実装が別に要り、結局2つに戻る説がある
+
+* DONE opencode導入を考える
+:PROPERTIES:
+:CREATED: [2026-11-30 Mon 19:03]
+:END:
+
+* DONE program module同士の依存を導入するか考える
+:PROPERTIES:
+:CREATED: [2026-11-30 Mon 22:19]
+:END:
+
+* DONE mpv設定詰める
+:PROPERTIES:
+:CREATED: [2026-12-01 Tue 00:29]
+:END:
+
+* TODO emacsの正規表現を学ぶ
+:PROPERTIES:
+:CREATED: [2026-12-01 Tue 17:07]
+:END:
+
+* TODO visual-replace no zikkou hanni sentaku nituite siraberu
+:PROPERTIES:
+:CREATED: [2026-12-05 Sat 23:45]
+:END:
+
+* nixos boot - Google 検索 :link:
+https://www.google.com/search?client=firefox-b-d&channel=entpr&q=nixos+boot&mtid=7usWa5vlGrHs2roPpbXbgAg
